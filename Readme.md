@@ -1,3 +1,8 @@
+![img.png](img.png)
+
+
+
+
 # 📱 Descuentos App - Pantalla de Detalle
 
 Pantalla desarrollada en **Kotlin + Jetpack Compose** como parte del taller de la asignatura **Desarrollo de Aplicaciones Móviles**.
